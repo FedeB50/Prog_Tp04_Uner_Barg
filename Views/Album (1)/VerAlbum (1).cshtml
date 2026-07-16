@@ -1,0 +1,27 @@
+@using TP04.Models;
+<div class="general">
+<nav>
+    <ul>
+        <li>
+            <form asp-controller="Album" asp-action="AbrirPaquete" method="get">
+                <button type="submit">Abrir Paquete</button>
+            </form>
+        </li>
+        <li>
+            <form asp-controller="Album" asp-action="VerAlbum" method="get">
+                <button type="submit">Ver album</button>
+            </form>
+        </li>        
+    </ul>
+</nav>
+
+<h2>Album de figuritas</h2>
+
+<div class="album">
+    @foreach (Jugadores jugador in ViewBag.figuritasTodas)
+    {
+        <div class="figuritasDiv">
+            <img src="/images/jugadores/@jugador.foto" alt="@jugador.nombre" />
+        </div>
+    }
+</div>

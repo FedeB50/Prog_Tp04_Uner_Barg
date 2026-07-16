@@ -1,0 +1,104 @@
+html {
+  font-size: 14px;
+}
+
+@media (min-width: 768px) {
+  html {
+    font-size: 16px;
+  }
+}
+
+.btn:focus, .btn:active:focus, .btn-link.nav-link:focus, .form-control:focus, .form-check-input:focus {
+  box-shadow: 0 0 0 0.1rem white, 0 0 0 0.25rem #258cfb;
+}
+
+html {
+  position: relative;
+  min-height: 100%;
+}
+
+body {
+  margin-bottom: 60px;
+}
+
+.general, body{
+  background-color: rgb(151, 156, 160);
+}
+
+.form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
+  color: var(--bs-secondary-color);
+  text-align: end;
+}
+
+.form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
+  text-align: start;
+}
+
+nav ul li {
+    border-radius: 9px;
+    list-style-type: none;
+    background-color: rgb(158, 103, 103);
+    box-shadow: 5px 5px 5px rgb(122, 46, 46);
+    float: left;
+}
+
+nav ul li form{
+    text-decoration: underline;
+    font-size: 1.2em;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.paquete{
+    float: left;
+    margin: 1px;
+    display: flex;
+    
+}
+
+
+.paquete img, .album img {
+    width: 150px;
+    height: auto;
+}
+
+
+footer {
+    clear: both;
+}
+
+nav{
+  margin-left: 20%;
+}
+
+
+h2{
+  text-align: center;
+  float: left;
+  clear: both;
+  width: 100%;
+  
+}
+
+img{
+  margin: 3%;
+  margin-left: 10%;
+}
+
+.album{
+  clear: both;
+  width: 100%;
+}
+
+.figuritasDiv{
+    float: left;
+    width: 19%;
+    margin: 0.5%;
+    margin-bottom: 5%;
+    text-align: center;
+}
+
+.formulario{
+    clear: both;      
+    padding-top: 3%;   
+    text-align: center;
+}

@@ -1,0 +1,30 @@
+<div class="general">
+<nav>
+    <ul>
+        <li>
+            <form asp-controller="Album" asp-action="AbrirPaquete" method="post">
+                <button type="submit">Abrir Paquete</button>
+            </form>
+        </li>
+        <li>
+            <form asp-controller="Album" asp-action="VerAlbum" method="post">
+                <button type="submit">Ver Álbum</button>
+            </form>
+        </li>
+    </ul>
+</nav>
+
+<h2>Paquete de figuritas</h2>
+
+<div class="paquete">
+@foreach (Jugadores jugador in ViewBag.paquete)
+{
+    <img src="/images/jugadores/@jugador.foto" alt="@jugador.nombre" />
+}
+</div>
+
+    <form asp-controller="Album" asp-action="AbrirPaquete" method="post" class="formulario">
+        <button type="submit">Abrir otro Paquete</button>
+    </form>
+
+</div>
