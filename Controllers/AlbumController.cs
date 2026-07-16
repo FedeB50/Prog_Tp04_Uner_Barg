@@ -33,36 +33,20 @@ public class AlbumController : Controller
 
     return View("AbrirPaquete");
 }
-    
-    public IActionResult GetSelecciones()
-    {
-        DB bd = new DB();
-        ViewBag.selecciones = bd.GetSelecciones();
-        return View("VerAlbum");
-    }
-   
+      
 
     
     public IActionResult VerTodasFiguritas(){
         DB bd = new DB();
         ViewBag.figuritasTodas=bd.GetJugadores();
+        int i = 0;
+        foreach (Jugadores jugador in ViewBag.figuritasTodas)
+        {
+            ViewBag.cantFiguritas[i] = bd.GetCantidadFiguritas(i);
+            i++;
+        }
         return View("VerAlbum");
     }
-
-
-    public IActionResult VerFiguritasNoPegadas()
-    {
-        DB bd = new DB();
-        ViewBag.figuritas = bd.GetFiguritasNoPegadas();
-        for (int i = 0; i < ViewBag.figuritas.Count; i++)
-        {
-            int idJugador = ViewBag.figuritas[i].idJugadores;
-            int cantidadRepetidas = bd.GetCantidadFiguritasRepetidas(idJugador);
-            ViewBag.figuritas[i].cantidadRepetidas = cantidadRepetidas;
-        }
-        return View("VerFiguritas");
-    }
-
     
     [ResponseCache(Duration = 0, Location = ResponseCacheLocation.None, NoStore = true)]
     public IActionResult Error()

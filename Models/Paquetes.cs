@@ -11,7 +11,7 @@ public class Paquetes
             Random random = new Random();
             int numeroAleatorio = random.Next(0, figuritas.Count());
             paquete.Add(figuritas[numeroAleatorio]);
-            bd.ActualizarFigurita(figuritas[numeroAleatorio].idJugadores, true);
+            bd.ActualizarFigurita(figuritas[numeroAleatorio].idJugadores);
         }
         return paquete;
     }

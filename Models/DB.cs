@@ -37,11 +37,11 @@ public class DB
         }
     }
 
-    public int GetCantidadFiguritasRepetidas (int idJugador)
+    public int GetCantidadFiguritas (int idJugador)
     {
         using (SqlConnection conexion = new SqlConnection(_connectionString))
         {
-            string query = "SELECT COUNT(*) FROM Figuritas WHERE idJugadores = @idJugador";
+            string query = "SELECT cantidad FROM Figuritas WHERE idJugadores = @idJugador";
             int cantidadRepetidas = conexion.ExecuteScalar<int>(query, new { idJugador });
             return cantidadRepetidas;
         }
